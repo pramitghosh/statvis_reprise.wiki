@@ -89,5 +89,4 @@ invalid 'row.names' length
 Apart from these, there are a few warning messages that are shown but they are mostly harmless and do not interfere with the functioning. Of course, it would be useful to resolve those for future use.
 
 ## Contact
-If you have any questions or suggestions, I would love to hear them. Please contact me (Pramit Ghosh) by mailto:pramitghosh@uni-muenster.de[email].
-
+If you have any questions or suggestions, I would love to hear them. Please contact me (Pramit Ghosh) via email: <pramitghosh@uni-muenster.de>
